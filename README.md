@@ -58,11 +58,6 @@ Building machine-learning models and automated workflows for materials design an
 
 ## Featured Projects
 
-### Materials Transport ML
-Machine learning models for predicting transport properties from molecular simulation data.
-
-🔗 Repository: materials-transport-ml
-
 ### Sound Event Classification
 Machine learning pipeline for classifying environmental sounds and activities.
 
@@ -73,12 +68,4 @@ Python tools for identifying hybridization states in amorphous carbon structures
 
 🔗 Repository: hybridization-state-analysis
 
-### Ferrocene Topology Builder
-Automated workflow for generating molecular topologies and force field inputs for ferrocene derivatives.
 
-🔗 Repository: ferrocene-topology-builder
-
-### Simulation Analysis Toolkit
-Collection of tools for MSD, RDF, diffusion coefficient, and structural analysis of molecular dynamics trajectories.
-
-🔗 Repository: simulation-analysis-toolkit
